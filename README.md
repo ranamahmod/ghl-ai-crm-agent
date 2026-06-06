@@ -1,6 +1,6 @@
 # GHL AI CRM Agent
 
-Automates lead scoring and pipeline management in GoHighLevel. Upload a CSV of leads, let the AI agent score and qualify each one, and watch them flow into the right GHL pipeline stages automatically.
+I built an AI agent that takes a raw CSV of leads, scores and qualifies each one using AI reasoning, and automatically places them into the right GoHighLevel pipeline stage — hot, warm, or cold — complete with a scoring rationale for every decision.
 
 ---
 
